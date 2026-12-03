@@ -1,4 +1,15 @@
 {
   "version": 1,
-  "notes": []
+  "notes": [
+    {
+      "key": "path:01. Inbox/0.1 세그먼테이션.md",
+      "slug": "01-세그먼테이션",
+      "title": "0.1 세그먼테이션",
+      "updated": "2026-12-03T08:27:00.129Z",
+      "files": [
+        "01-세그먼테이션/index.html"
+      ],
+      "listed": false
+    }
+  ]
 }
