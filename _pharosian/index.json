@@ -1,6 +1,7 @@
 {
   "version": 1,
   "title": "Pharosian Note",
+  "accent": "#1e3a8a",
   "notes": [
     {
       "key": "path:01. Inbox/0.1 세그먼테이션.md",
